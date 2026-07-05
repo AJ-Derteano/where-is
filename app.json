@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "¿Dónde Está?",
+    "slug": "donde-esta",
+    "version": "1.0.0",
+    "scheme": "inventariohogar",
+    "icon": "./assets/icon.png",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B1220",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1220"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rioki.inventariohogar",
+      "deploymentTarget": "16.4"
+    },
+    "android": {
+      "package": "com.rioki.inventariohogar",
+      "minSdkVersion": 24,
+      "targetSdkVersion": 35
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "La app accede a tus fotos para adjuntarlas a los objetos de tu inventario.",
+          "cameraPermission": "La app usa la cámara para fotografiar los objetos de tu inventario."
+        }
+      ],
+      "expo-sharing",
+      "expo-status-bar",
+      "expo-font"
+    ]
+  }
+}
